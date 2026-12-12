@@ -309,32 +309,7 @@ docs/                 deck, citation review, reviews by outside people, study pr
 
 </details>
 
-## 🧪 What it is not yet
 
-We would rather show a limit than hide one.
-
-- **Synthetic data.** Two made-up product families: the catheter CVC-7020 (4 SKUs × pouch and shelf box × US/EU ×
-  EN/DE/FR = 32 labels) and WR-83 (16 labels). The benchmark uses the catheter family only.
-- **Rules:** 10 active, clause-cited rules from FDA 21 CFR 801, the FDA MRI guidance and EU MDR 2017/745, plus 5
-  proposed rules that enter only through a governed change (1 signed off, 4 waiting). Signed off by the project
-  author and reviewed in part by peers, **not yet by a regulatory professional**.
-- **EU labels** are complete for the modelled requirements only after the change that adds the four proposed EU rules.
-  Until then an EU label is reported as REVIEW_REQUIRED with the missing items.
-- **Symbols** are the project's own drawings, not licensed ISO/ASTM artwork; ISO 15223-1 reference numbers await
-  verification.
-- **The benchmark was measured on earlier artwork**, before the symbols were redrawn (ADR-038), and has not been run
-  again on the new artwork.
-- **Few real AI answers are saved for offline replay** (one each for wording, back-translation, a plain request, a rule
-  proposal and a layout request). They show that the path works, not how good the model is.
-- **Integrations** (PLM, ERP, RIM) are simulated file adapters. The line check is simulated on images and is never
-  line clearance.
-- **Change Forecast** says what would happen if a change came, not how likely it is. It cannot know the new text of a rule.
-- **Photos** in Compliance Check and Artwork Compare, and **Live Scanner**, were tested with simulated photos and a
-  simulated camera, not yet with real photos, a real camera and a real print. A picture never passes by itself, and
-  Live Scanner records nothing.
-- **Signatures** are Part 11-style demonstration controls on simulated accounts, not validated e-signatures.
-- AI-assisted work is labelled `ai_provisional` everywhere and listed in the
-  [humanisation backlog](docs/humanisation-backlog.md); it is never recorded as human review.
 
 <div align="center">
 <br>
